@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Автойл-Центр — автомасла и автотовары в Татарстане</title>
+<meta name="description" content="Моторные масла, фильтры, аккумуляторы и автохимия. Подбор по вязкости, артикулу и OEM. Казань и Набережные Челны.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="data:,">
+<link rel="preload" href="./assets/cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./shop.css">
+<script defer src="./products.js"></script><script defer src="./shop.js"></script>
+</head>
+<body>
+<svg style="display:none" aria-hidden="true"><symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol><symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol><symbol id="up" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol><symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol><symbol id="user" viewBox="0 0 24 24"><circle cx="12" cy="7" r="4.3"/><path d="M3.5 21c0-5.3 3.9-7.3 8.5-7.3s8.5 2 8.5 7.3"/></symbol><symbol id="heart" viewBox="0 0 24 24"><path d="M20 12.5 12 21l-8-8.5C-2 5.3 6-1 12 5.6 18-1 26 5.3 20 12.5Z"/></symbol><symbol id="cart" viewBox="0 0 24 24"><path d="M1 3h3l3 13h12.5L22 7H5.3"/><circle cx="8.5" cy="20.5" r="1"/><circle cx="18" cy="20.5" r="1"/></symbol><symbol id="find" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="M16 16l5.5 5.5"/></symbol><symbol id="menu" viewBox="0 0 24 24"><path d="M2 5h20M2 12h20M2 19h14"/></symbol><symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></symbol><symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol><symbol id="minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol><symbol id="phone" viewBox="0 0 24 24"><path d="m8.6 3.9 1.2 3.5a1.8 1.8 0 0 1-.47 1.89l-1.44 1.43a15 15 0 0 0 5.39 5.39l1.43-1.44a1.8 1.8 0 0 1 1.89-.47l3.5 1.2a1.9 1.9 0 0 1 1.3 1.89v2.55a1.9 1.9 0 0 1-2.11 1.88C10.63 20.64 3.36 13.37 2.28 4.71A1.9 1.9 0 0 1 4.16 2.6h2.55a1.9 1.9 0 0 1 1.89 1.3Z"/></symbol><symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol><symbol id="oil" viewBox="0 0 24 24"><path d="M12 2c-1 3-7 9-7 13a7 7 0 0 0 14 0c0-4-6-10-7-13Z"/><path d="M9 15q0 2 2 3"/></symbol><symbol id="filter" viewBox="0 0 24 24"><path d="M2 7h5m5 0h10M2 17h10m5 0h5"/><circle cx="9.5" cy="7" r="2.5"/><circle cx="14.5" cy="17" r="2.5"/></symbol></svg>
+<div class="utility"><div class="wrap">
+<button data-go="city" class="location"><svg aria-hidden="true"><use href="#pin"/></svg><span data-city></span><svg aria-hidden="true"><use href="#down"/></svg></button>
+<button data-go="about" class="wide">О компании</button><button data-go="contacts" class="wide">Контакты</button>
+<a class="wide" href="https://avtoil-roznica.ru/" target="_blank" rel="noopener">Розничный магазин <svg aria-hidden="true"><use href="#up"/></svg></a>
+<span class="hours">Пн–Пт, 08:00–17:00</span><a class="phone" data-phone></a>
+</div></div>
+<header><div class="wrap bar">
+<button class="logo" data-go="home" aria-label="Автойл-Центр, на главную"><img src="./assets/logo.png" width="244" height="38" alt="Автойл-Центр"></button>
+<button class="btn menu" data-go="menu" aria-label="Каталог"><svg aria-hidden="true"><use href="#menu"/></svg><span>Каталог</span></button>
+<form role="search" id="searchbar"><input id="query" aria-controls="suggestions" aria-expanded="false" type="search" placeholder="Поиск по названию, артикулу или OEM" autocomplete="off" aria-label="Поиск по каталогу" maxlength="96"><button aria-label="Найти"><svg aria-hidden="true"><use href="#find"/></svg></button><div id="suggestions" hidden></div></form>
+<div class="tools">
+<a href="https://avtoil.ru/profile/" target="_blank" rel="noopener" aria-label="Войти на avtoil.ru"><svg aria-hidden="true"><use href="#user"/></svg><span>Войти</span></a>
+<button aria-label="Избранное" data-go="favs"><svg aria-hidden="true"><use href="#heart"/></svg><span>Избранное</span><b data-favcount></b></button>
+<button aria-label="Корзина" data-go="cart"><svg aria-hidden="true"><use href="#cart"/></svg><span>Корзина</span><b data-count></b></button>
+</div></div></header>
+<main class="wrap">
+<div id="home">
+<section class="hero">
+<img class="heroimg" src="./assets/ravenol.webp" fetchpriority="high" alt="RAVENOL FEL 5W-30, канистры 1 и 4 литра">
+<div class="copy">
+<div class="eyebrow"><em></em>Моторные масла</div>
+<h1>RAVENOL FEL<br>5W-30</h1>
+<p>Синтетическое моторное масло</p>
+<button data-go="fel" class="btn">Выбрать объём <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+</div></section>
+<section class="departments"><div class="title"><h2>Категории товаров</h2><button class="link" data-go="all">Весь каталог <svg aria-hidden="true"><use href="#arrow"/></svg></button></div><div class="tiles"></div></section>
+</div>
+<section id="catalog">
+<div class="crumb" hidden><button data-go="home">Главная</button> / <button data-go="all">Каталог</button></div>
+<div class="title"><h2 id="heading">Товары</h2><button data-go="pick" class="link"><svg aria-hidden="true"><use href="#oil"/></svg> Подбор масла</button></div>
+<div id="filters"></div><div id="results"></div><div id="more"></div>
+</section>
+</main>
+<footer><div class="wrap"><div><strong>Автойл-Центр</strong><p>Автотовары оптом и в розницу с 2002 года</p><button data-go="about">О компании <svg aria-hidden="true"><use href="#up"/></svg></button></div><div><button data-go="city"><span data-city></span><svg aria-hidden="true"><use href="#down"/></svg></button><p id="address"></p><button data-go="contacts">Контакты филиалов</button></div><div><a data-phone></a><p>Пн–Пт, 08:00–17:00</p><a id="email"></a></div></div><div class="wrap fine">Прототип витрины ООО «Автойл-Центр». Цены и наличие уточняйте у менеджера.</div></footer>
+<dialog id="panel" aria-labelledby="modalTitle"><div class="top"><h2 id="modalTitle"></h2><button data-go="close" aria-label="Закрыть"><svg aria-hidden="true"><use href="#close"/></svg></button></div><div id="body"></div></dialog>
+<div id="notice" role="status"></div>
+</body></html>
